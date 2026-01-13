@@ -1,0 +1,65 @@
+.fs-7 {
+    font-size: 0.7rem;
+}
+
+.ff-second {
+    font-family: var(--font-family-2);
+}
+
+.ff-third {
+    font-family: var(--font-family-3);
+}
+
+.ff-fourth {
+    font-family: var(--font-family-4);
+}
+
+.ff-fifth {
+    font-family: var(--font-family-5);
+}
+
+.text-dirt {
+    color: #424242;
+}
+
+.text-dirt-2 {
+    color: #565656;
+}
+
+.bg-light-gray {
+    background: #F0F0F0;
+}
+
+.btn-black {
+    background: black;
+    border-radius: 0;
+    color: white;
+    padding: 12px 45px;
+    border: none;
+}
+
+.btn-black-outline {
+    color: black;
+    padding: 12px 45px;
+    border-radius: 0;
+    border: 1px solid black;
+}
+
+.w-fit-content {
+    width: fit-content;
+}
+
+@media(max-width: 990px) {
+    .w-sm-100 {
+        width: 100%;
+    }
+}
+
+@media(max-width: 768px) {
+
+    .btn-black,
+    .btn-black-outline {
+        padding: 8px 25px;
+        font-size: 14px;
+    }
+}

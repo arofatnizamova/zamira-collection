@@ -1,0 +1,150 @@
+.white-togler .navbar-toggler-icon {
+    width: 1em;
+    height: 1.1em;
+    background-image: url('../icons/white-burger.svg');
+}
+
+.dropdown-menu {
+    background-color: black;
+    border-radius: 0;
+    --bs-dropdown-min-width: 100%;
+    --bs-dropdown-padding-y: 0;
+    margin: 0 !important;
+    border: none;
+}
+
+.dropdown-item {
+    color: white;
+}
+
+.dropdown-menu[data-bs-popper] {
+    top: 100%;
+    left: 0;
+    margin-top: 0;
+}
+
+.dropdown-toggle.show {
+    background: black;
+    color: white;
+}
+
+.btn.dropdown-toggle {
+    border-radius: 0;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.dropdown-item:focus,
+.dropdown-item:hover {
+    color: black !important;
+    background-color: white;
+}
+
+.dropdown-toggle::after {
+    display: none;
+}
+
+.navbar-down .nav-link {
+    font-weight: 500;
+    color: black;
+    padding-left: 0 !important;
+}
+
+.navbar-down .navbar-toggler-icon {
+    width: 1em;
+    height: 1.1em;
+    background-image: url('../icons/black-burger.svg');
+}
+
+.navbar-toggler:focus,
+.navbar-toggler {
+    box-shadow: none;
+    border: none;
+}
+
+.form-control {
+    border: none;
+    border-bottom: 2px solid black;
+    border-radius: 0;
+    background: transparent;
+    padding-left: 0;
+    padding-bottom: 10px;
+}
+
+.form-control::placeholder {
+    text-transform: uppercase;
+    color: black;
+}
+
+.form-control:focus {
+    background: transparent;
+    box-shadow: none;
+    border-color: black;
+}
+
+.breadcrumb {
+    margin: 20px 0;
+}
+
+.page-link {
+    border: 1px solid #1B1B1B;
+    border-radius: 50px;
+    color: black;
+}
+
+.page-link:hover,
+.page-link:focus {
+    z-index: 2;
+    color: white;
+    background-color: black;
+    border-color: black;
+    box-shadow: none;
+}
+
+.page-item:first-child .page-link {
+    border-radius: 50px 0 0 50px;
+    padding: 10px 40px;
+    background: black;
+    color: white;
+}
+
+.page-item:last-child .page-link {
+    border-radius: 0 50px 50px 0;
+    padding: 10px 40px;
+    background: black;
+    color: white;
+}
+
+.pagination {
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+    margin-top: 50px;
+}
+
+@media(max-width: 1200px) {
+    .btn.dropdown-toggle {
+        padding-left: 0;
+        width: 100%;
+        text-align: start;
+    }
+}
+
+@media(max-width: 576px) {
+    .form-control::placeholder {
+        font-size: 14px;
+    }
+
+    .page-item:first-child .page-link,
+    .page-item:last-child .page-link {
+        padding: 5px 20px;
+        font-size: 14px;
+    }
+
+    .page-link {
+        padding: 5px 10px;
+        font-size: 14px;
+    }
+
+
+}

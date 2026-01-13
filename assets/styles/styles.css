@@ -1,0 +1,153 @@
+body {
+    line-height: 1.2;
+    font-family: var(--font-family-1);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+
+.navbar-top .nav-link {
+    color: white;
+}
+
+.navbar-top .nav-link:hover {
+    text-decoration: underline;
+}
+
+.language-link.active {
+    color: #ABABAB;
+}
+
+.language-switcher {
+    position: relative;
+}
+
+.language-switcher::before {
+    content: '';
+    position: absolute;
+    width: 1px;
+    height: 100%;
+    background: white !important;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.slider-btn {
+    background: black;
+    padding: 15px 18px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.slider-btn-left {
+    left: -15px;
+}
+
+.slider-btn-right {
+    right: -15px;
+}
+
+.img-border-card {
+    width: 95%;
+    height: 95%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 1px solid white;
+}
+
+.footer-link {
+    transition: all 0.3s ease;
+}
+
+.footer-link:hover {
+    text-decoration: underline;
+}
+
+.gallery {
+    column-count: 3;
+    column-gap: 16px;
+}
+
+.gallery a {
+    break-inside: avoid;
+    margin-bottom: 16px;
+    display: block;
+}
+
+.gallery img {
+    width: 100%;
+    display: block;
+}
+
+/* .swiper-thumbs .swiper-slide img {
+    height: 100px;
+    max-height: 500px;
+} */
+
+.swiper-slide img {
+    max-height: 500px;
+}
+
+.bg-social-icon {
+    height: 30px;
+    width: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact .form-control::placeholder {
+    text-transform: capitalize;
+}
+
+.social-widget {
+    background: black;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 50px;
+    font-size: 40px;
+    position: fixed;
+    cursor: pointer;
+    right: 3%;
+    bottom: 10%;
+
+}
+
+@media(max-width:768px) {
+    .gallery {
+        column-count: 2;
+    }
+
+    .banner-img-size {
+        height: 400px;
+    }
+}
+
+@media(max-width:576px) {
+    .banner-img-size {
+        height: 350px;
+    }
+
+    .slider-btn {
+        padding: 10px 15px;
+    }
+
+    .gallery {
+        column-count: 1;
+    }
+
+    .swiper-slide img {
+        max-height: 350px;
+    }
+}
